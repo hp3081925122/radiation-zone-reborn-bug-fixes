@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#radiation_zone_reborn:is_radiation_zone",
+  "features": "radiation_zone_reborn:bone_charcoal_ore",
+  "step": "underground_ores"
+}

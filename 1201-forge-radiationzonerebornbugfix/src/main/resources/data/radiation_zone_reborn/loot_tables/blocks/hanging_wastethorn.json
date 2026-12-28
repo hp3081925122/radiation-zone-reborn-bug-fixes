@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "radiation_zone_reborn:hanging_wastethorn",
+              "conditions": [
+                {
+                  "condition": "forge:can_tool_perform_action",
+                  "action": "shears_dig"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "radiation_zone_reborn:thorn_branch",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.25
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "radiation_zone_reborn:blocks/hanging_wastethorn"
+}

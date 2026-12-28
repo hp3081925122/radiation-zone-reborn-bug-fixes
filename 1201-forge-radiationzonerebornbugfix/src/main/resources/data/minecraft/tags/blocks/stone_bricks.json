@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "radiation_zone_reborn:cracked_decayed_stone_bricks",
+    "radiation_zone_reborn:decayed_stone_bricks",
+    "radiation_zone_reborn:chiseled_decayed_stone_bricks"
+  ]
+}

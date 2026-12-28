@@ -1,0 +1,10 @@
+{
+  "parent": "radiation_zone_reborn:custom/fish_trap",
+  "textures": {
+    "all": "radiation_zone_reborn:block/fish_trap",
+    "particle": "radiation_zone_reborn:block/fish_trap_break",
+    "0": "radiation_zone_reborn:block/fish_trap",
+    "missing": "radiation_zone_reborn:block/fish_trap"
+  },
+  "render_type": "cutout"
+}

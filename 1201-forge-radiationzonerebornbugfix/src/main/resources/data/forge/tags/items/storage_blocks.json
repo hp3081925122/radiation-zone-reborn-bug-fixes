@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "radiation_zone_reborn:giantrock_block",
+    "radiation_zone_reborn:sedisilver_block",
+    "radiation_zone_reborn:raw_sedisilver_block"
+  ]
+}

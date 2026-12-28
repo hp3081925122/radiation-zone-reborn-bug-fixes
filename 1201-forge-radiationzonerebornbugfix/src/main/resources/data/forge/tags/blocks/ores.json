@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "radiation_zone_reborn:frostbitten_giantrock_ore",
+    "radiation_zone_reborn:frostbitten_radiance_crystal_ore",
+    "radiation_zone_reborn:bone_charcoal_ore",
+    "radiation_zone_reborn:frostbitten_bone_charcoal_ore",
+    "radiation_zone_reborn:sedisilver_ore",
+    "radiation_zone_reborn:giantrock_ore",
+    "radiation_zone_reborn:radiance_crystal_ore",
+    "radiation_zone_reborn:frostbitten_sedisilver_ore"
+  ]
+}

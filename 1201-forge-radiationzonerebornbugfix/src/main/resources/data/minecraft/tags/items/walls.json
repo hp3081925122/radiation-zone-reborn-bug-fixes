@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "radiation_zone_reborn:packed_silt_wall",
+    "radiation_zone_reborn:decayed_stone_brick_wall",
+    "radiation_zone_reborn:polished_ghost_block_wall",
+    "radiation_zone_reborn:decayed_stone_wall",
+    "radiation_zone_reborn:frostbitten_stone_brick_wall",
+    "radiation_zone_reborn:polished_dark_ghost_block_wall",
+    "radiation_zone_reborn:silt_brick_wall",
+    "radiation_zone_reborn:taintstone_brick_wall",
+    "radiation_zone_reborn:wasteland_sandstone_wall",
+    "radiation_zone_reborn:frostbitten_stone_wall",
+    "radiation_zone_reborn:frostbite_brick_wall"
+  ]
+}

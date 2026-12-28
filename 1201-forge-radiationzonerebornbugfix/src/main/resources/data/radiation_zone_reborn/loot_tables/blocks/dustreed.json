@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "radiation_zone_reborn:dustreed",
+              "conditions": [
+                {
+                  "condition": "forge:can_tool_perform_action",
+                  "action": "shears_dig"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "radiation_zone_reborn:wastefiber",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "radiation_zone_reborn:blocks/dustreed"
+}

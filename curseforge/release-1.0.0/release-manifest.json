@@ -1,0 +1,32 @@
+{
+  "projectId": "1911273",
+  "account": "primary",
+  "files": [
+    {
+      "minecraft": "1.20.1",
+      "artifact": "E:\\模组\\发cf的模组\\AAA-MCR bug 修复\\辐射荒原再行bug修复\\1201-forge-radiationzonerebornbugfix\\build\\libs\\radiationzonerebornbugfix-1.20.1-forge-1.0.0.jar",
+      "sha256": "b7771b18a63fa6146b8a34a976bf8395e04ca76f4f7330d500c49daa62c58ea0",
+      "metadata": {
+        "changelog": "## 1.0.0 for Minecraft 1.20.1 Forge\n\nInitial release targeting **Radiation Zone: Reborn** 1.4.1.4 (Forge 1.20.1).\n\n- **Bosses & Combat**: Fixes Wastelands Tyrant phase transitions under external damage boosts/reductions and prevents Phase 3 from reverting to Phase 2 (while honoring `/kill`); fixes Sandstorm Wither zero-distance reflection NaN motion and mobGriefing checks, indirect decay targeting, pet/summon friendly fire, offhand attacks, and Soul Warlock reflection loops.\n- **Multiplayer Summons & Stability**: Isolates simultaneous summons so nearby players do not overwrite each other's summoned mobs; holds expired Living Weapons until their owner returns to the same dimension; fixes delayed-task leaks, menu sync crashes, packet checks, and safe cross-dimension portals.\n- **Worldgen, Ores & Performance**: Restricts Radiation Zone ores and peat to Radiation Zone biomes, completes geode mirrors, stops idle block ticks and redundant syncs, caches armor models, and adds optional caps for spawns, summons, bone spikes, and tracking range.\n- **Containers, Items & Visuals**: Fixes structure loot chests, menu distance checks, decoration container hopper protection, item stacking/cooldowns, 17 missing map colors, mining/pickaxe/shears tags, Fish Trap textures, boss bar spacing, screen shake cleanup, and missing localization keys.\n\n---\n\n## 1.0.0 版（Minecraft 1.20.1 Forge）\n\n首个正式版本，适配 **辐射荒原：再行（Radiation Zone: Reborn）** 1.4.1.4（Forge 1.20.1）。\n\n- **Boss 与战斗修复**：修正荒原暴君在外部增减伤下的转阶段误判，阻止三阶段倒退回二阶段复活并放行 `/kill`；修复砂岩凋灵零距离反弹异常速度与破坏权限、间接衰变敌我判定、驯服生物离线友伤、副手攻击与术灵反伤递归。\n- **多人召唤与稳定性**：按实际生成结果隔离多人同刻召唤归属，活化武器到期后等待主人回到同维度再返还；修复延迟任务积压、菜单同步空指针、按键与坐骑校验及跨维传送破坏建筑问题。\n- **世界生成、矿物与性能**：将四种矿石与泥炭收紧到辐射荒原群系，补全晶簇镜像，减少空闲方块调度与冗余同步，缓存盔甲模型，并可选配置刷怪、召唤、骨刺与追踪上限。\n- **容器、物品与视效**：修复结构箱战利品、菜单距离校验、装饰容器防自动化塞入、物品合并与末次冷却、17 种缺色方块地图色、矿石挖掘与标准镐/剪刀标签、鱼笼纹理、Boss 血条间距、震屏残留及缺失本地化键。",
+        "changelogType": "markdown",
+        "displayName": "1.20.1-Forge-Radiation Zone: Reborn Bug Fixes-1.0.0",
+        "gameVersions": [
+          9990,
+          7498,
+          8326,
+          9638,
+          9639
+        ],
+        "releaseType": "release",
+        "relations": {
+          "projects": [
+            {
+              "slug": "radiation-zone-reborn",
+              "type": "requiredDependency"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

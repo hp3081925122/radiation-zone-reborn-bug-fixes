@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "radiation_zone_reborn:sedisilver_inlaid_chiseled_taintstone_brick_slab",
+    "radiation_zone_reborn:polished_ghost_block_slab",
+    "radiation_zone_reborn:packed_silt_slab",
+    "radiation_zone_reborn:frostbitten_stone_brick_slab",
+    "radiation_zone_reborn:fumeshroom_slab",
+    "radiation_zone_reborn:frostbitten_stone_slab",
+    "radiation_zone_reborn:frostbite_brick_slab",
+    "radiation_zone_reborn:silt_brick_slab",
+    "radiation_zone_reborn:decayed_stone_brick_slab",
+    "radiation_zone_reborn:decayed_stone_slab",
+    "radiation_zone_reborn:chiseled_taintstone_brick_slab",
+    "radiation_zone_reborn:polished_dark_ghost_block_slab",
+    "radiation_zone_reborn:taintstone_brick_slab",
+    "radiation_zone_reborn:wasteland_sandstone_slab"
+  ]
+}
