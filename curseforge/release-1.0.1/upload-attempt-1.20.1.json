@@ -1,0 +1,28 @@
+{
+  "startedUtc": "2027-01-02T02:04:54.810851+00:00",
+  "projectId": "1911273",
+  "account": "primary",
+  "tokenEnv": "CURSEFORGE_API_TOKEN",
+  "sha256": "fb1d06eb113042393b0994e3d6a79ef106166f589da4cc7295c3aa5d3c097258",
+  "metadata": {
+    "changelog": "Fixed a crash when using summoning weapons with Courtyard of Memories installed.\n\n---\n\n修复与「忆庭」同时安装时，使用召唤武器可能导致游戏崩溃的问题。",
+    "changelogType": "markdown",
+    "displayName": "1.20.1-Forge-Radiation Zone: Reborn Bug Fixes-1.0.1",
+    "gameVersions": [
+      9990,
+      7498,
+      8326,
+      9638,
+      9639
+    ],
+    "releaseType": "release",
+    "relations": {
+      "projects": [
+        {
+          "slug": "radiation-zone-reborn",
+          "type": "requiredDependency"
+        }
+      ]
+    }
+  }
+}
